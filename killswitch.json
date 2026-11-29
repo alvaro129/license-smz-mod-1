@@ -1,8 +1,8 @@
 {
-  "killSwitchActive": true,
+  "killSwitchActive": false,
   "adminWaNumber": "6289531157173",
   "mode": "WHITE_SCREEN",
-  "updatedAt": "2026-11-29T14:27:09.580Z",
+  "updatedAt": "2026-11-29T14:28:16.825Z",
   "actor": "Admin Dashboard V17",
   "targetedDevices": []
 }
